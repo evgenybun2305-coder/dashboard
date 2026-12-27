@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS coins (
+    id SERIAL PRIMARY KEY,
+    name TEXT NOT NULL,
+    price TEXT,
+    percent_1h TEXT,
+    percent_24h TEXT,
+    percent_7d TEXT,
+    parsed_at TIMESTAMP DEFAULT NOW()
+);
+
+CREATE INDEX IF NOT EXISTS idx_coins_parsed_at ON coins (parsed_at DESC);
