@@ -1,0 +1,45 @@
+# Secrets and local configuration
+.env
+.env.*
+*.env
+secrets/
+config.local.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+known_hosts
+.ssh/
+.envrc
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data, dumps and logs
+*.log
+*.dump
+*.sql
+*.sqlite
+*.db
+backups/
+data/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local infrastructure state
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+terraform.tfvars.json
+crash.log
+
+# Local Docker overrides
+docker-compose.override.yml
